@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ismaelhijazi.com"><img src="banner.png" alt="The E-Wallet System and the Branch Portal, built by Ismael Hijazi" width="900" /></a>
+  <a href="https://ismaelhijazi.com"><img src="banner.png" alt="The E-Wallet System and the Attendance Management System, built by Ismael Hijazi" width="900" /></a>
 </p>
 
 ---
