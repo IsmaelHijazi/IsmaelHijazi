@@ -18,9 +18,12 @@
 
 ## 👋 About Me
 
-- **Solution Expert** at **LEXZUR**: I turn client requirements into a configured system, migrate the data and deploy it
-- Before that, **Software Engineer** at **Money Over Line**, where I built a fintech app for **real-time money transfers and cash-outs**
-- **B.Sc. in Computer Science** from Rafik Hariri University
+**Solution Expert at LEXZUR and Software Engineer**, experienced in full-stack development and enterprise software implementation, from client requirements and data migration to deployment on Windows and Linux servers.
+
+- **Full-stack development**: web and cross-platform apps, REST APIs, databases and responsive interfaces
+- **Fintech**: real-time money transfers, cash-outs and compliance dashboards at Money Over Line
+- **Enterprise implementation**: client meetings, requirements, system configuration and data migration
+- **Education**: B.Sc. in Computer Science, Rafik Hariri University
 
 ---
 
