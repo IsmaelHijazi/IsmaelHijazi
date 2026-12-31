@@ -63,22 +63,22 @@
 
 ## 🏆 Highlights
 
-- 💳 **[E-Wallet System](https://github.com/IsmaelMH1/E-wallet_Remit_System-admin-demo)**  
+- 💳 **[E-Wallet System](https://github.com/IsmaelHijazi/E-wallet_Remit_System-admin-demo)**  
   Checks clients against the OFAC and SIC lists, flags or blocks risky transfers, and fills the central bank reports. Public demo with sample data.
 
-- 🏦 **[Branch Portal](https://github.com/IsmaelMH1/Branch-portal-demo)**  
+- 🏦 **[Branch Portal](https://github.com/IsmaelHijazi/Branch-portal-demo)**  
   Desktop app for money transfer branches: ID scan, transfers, cash payouts and receipts. Public demo with sample data.
 
-- 🕒 **[Attendance Management System](https://github.com/IsmaelMH1/Attendance-Management-System)**  
+- 🕒 **[Attendance Management System](https://github.com/IsmaelHijazi/Attendance-Management-System)**  
   Reads check-ins from a staff attendance device and shows who is at work, late or absent.
 
-- 📊 **[Fitness Gym Expenses System](https://github.com/IsmaelMH1/Gym-Expensis-system)**  
+- 📊 **[Fitness Gym Expenses System](https://github.com/IsmaelHijazi/Gym-Expensis-system)**  
   Records daily expenses, plans a budget for each category and closes the month with a clear report.
 
-- 🔀 **[DFA Visualizer](https://github.com/IsmaelMH1/DFA_Visualizer)**  
+- 🔀 **[DFA Visualizer](https://github.com/IsmaelHijazi/DFA_Visualizer)**  
   Minimizes finite automata, checks whether two are equivalent and draws them as you type.
 
-- 🙂 **[Moodify](https://github.com/IsmaelMH1/Moodify)**  
+- 🙂 **[Moodify](https://github.com/IsmaelHijazi/Moodify)**  
   Detects the emotion in a photo, then writes a caption and hashtags to match.
 
 ---
