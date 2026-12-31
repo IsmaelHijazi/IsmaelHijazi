@@ -51,14 +51,13 @@
 - **Data migration**: legacy systems → LEXZUR platform, complete and accurate
 - **Servers**: Windows and Linux hosting, Apache, SSL/TLS certificates and production troubleshooting
 
-<details>
-  <summary><b>💡 Certificates and Languages</b></summary>
+---
 
-- CCNA, Networking
-- Ethical Hacking Foundation, ETH101
-- English and Arabic
+## 📜 Certificates and Languages
 
-</details>
+- **CCNA**: Networking
+- **Ethical Hacking Foundation**: ETH101
+- **Languages**: English and Arabic
 
 ---
 
