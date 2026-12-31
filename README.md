@@ -21,8 +21,8 @@
 **Solution Expert at LEXZUR and Software Engineer**, experienced in full-stack development and enterprise software implementation, from client requirements and data migration to deployment on Windows and Linux servers.
 
 - **Full-stack development**: web and cross-platform apps, REST APIs, databases and responsive interfaces
-- **Fintech**: real-time money transfers, cash-outs and compliance dashboards at Money Over Line
 - **Enterprise implementation**: client meetings, requirements, system configuration and data migration
+- **Servers and deployment**: Windows and Linux servers, Apache, SSL/TLS certificates and hardening
 - **Education**: B.Sc. in Computer Science, Rafik Hariri University
 
 ---
